@@ -1,0 +1,93 @@
+  body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f0f0f0;
+    }
+
+    .calculator {
+      max-width: 400px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    .calculator h2 {
+      text-align: center;
+    }
+
+    .calculator div {
+      margin-bottom: 15px;
+    }
+
+    .calculator input, .calculator select {
+      width: 100%;
+      padding: 8px;
+      font-size: 16px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    .addons label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: normal;
+    }
+
+    .total {
+      font-size: 20px;
+      color: green;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 500px) {
+      .calculator {
+        padding: 15px;
+      }
+    }  body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f0f0f0;
+    }
+
+    .calculator {
+      max-width: 400px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    .calculator h2 {
+      text-align: center;
+    }
+
+    .calculator div {
+      margin-bottom: 15px;
+    }
+
+    .calculator input, .calculator select {
+      width: 100%;
+      padding: 8px;
+      font-size: 16px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    .addons label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: normal;
+    }
+
+    .total {
+      font-size: 20px;
+      color: green;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 20px;
+    }
